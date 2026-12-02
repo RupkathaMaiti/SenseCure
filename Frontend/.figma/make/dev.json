@@ -1,0 +1,8 @@
+{
+ 
+  "installOn": [
+    "package.json"
+  ],
+  
+  "restartOn": []
+}

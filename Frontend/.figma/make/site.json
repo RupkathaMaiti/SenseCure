@@ -1,0 +1,10 @@
+{
+  "description": "An AI-powered health platform for individuals and families to assess disease risks, explore genetic insights, analyze medical reports, and better understand their health.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
