@@ -131,6 +131,17 @@ Both endpoints return:
 
 ### `GET /health` — Model status check
 
+
+## 🚧 Under Construction
+
+The following features are actively being developed and will be available in upcoming releases:
+
+- **AI Health Chatbot** — A conversational chatbot that walks you through your assessment results, answers follow-up health questions, and explains risk factors in plain language
+- **Agentic AI Image Diagnostics** — An autonomous AI agent that accepts medical images (X-rays, scans, etc.) and provides diagnostic insights using computer vision models
+
+These features are in progress and will be integrated into the existing SenseCure dashboard once ready.
+
+
 ---
 
 ## Disclaimer
